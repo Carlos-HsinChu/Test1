@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="個人技術作品集" />
+  <title>作品集 | CarlosLu</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">跳至主要內容</a>
+
+  <header class="site-header">
+    <nav class="nav" aria-label="主要導覽">
+      <a class="logo" href="#">CarlosLu</a>
+      <ul class="nav-links">
+        <li><a href="#hero">首頁</a></li>
+        <li><a href="#stack">技術棧</a></li>
+        <li><a href="#contact">聯絡</a></li>
+      </ul>
+      <div class="nav__end">
+        <time
+          class="header-clock"
+          id="headerClock"
+          datetime=""
+          aria-label="目前時間"
+        ></time>
+        <button
+          type="button"
+          class="theme-toggle"
+          id="themeToggle"
+          aria-label="切換亮色或深色模式"
+          title="切換主題"
+        >
+          <span class="theme-icon theme-icon--sun" aria-hidden="true">☀</span>
+          <span class="theme-icon theme-icon--moon" aria-hidden="true">☾</span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section id="hero" class="hero section-animate">
+      <div class="hero__inner">
+        <p class="hero__eyebrow">你好，我是</p>
+        <h1 class="hero__title">
+          <span class="hero__name hero__name--neon">CarlosLu</span>
+          <span class="hero__role">全端 / 前端工程師</span>
+        </h1>
+        <p class="hero__desc">
+          專注於打造清晰、可維護的使用者介面與穩定的後端服務，樂於學習新技術並將想法落地為產品。
+        </p>
+        <div class="hero__actions">
+          <a class="btn btn--gradient" href="#contact">與我聯絡</a>
+          <a class="btn btn--outline" href="#stack">查看技術棧</a>
+        </div>
+      </div>
+      <div class="hero__visual" aria-hidden="true">
+        <div class="hero__orb"></div>
+      </div>
+    </section>
+
+    <section id="stack" class="stack section-animate">
+      <div class="section-head">
+        <h2>技術棧</h2>
+        <p>日常開發中會用到的工具與框架</p>
+      </div>
+      <ul class="stack-grid" role="list">
+        <li class="stack-card">
+          <span class="stack-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L2 7l10 5 10-5-10-5zm0 9l2.5-1.25L12 8.5l-2.5 1.25L12 11zm0 2.5l-5-2.5-5 2.5L12 22l10-8.5-5-2.5-5 2.5z"/></svg>
+          </span>
+          <span class="stack-card__name">HTML / CSS</span>
+        </li>
+        <li class="stack-card">
+          <span class="stack-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 3h18v18H3V3zm16 16V5H5v14h14zM7 7h10v2H7V7zm0 4h10v2H7v-2zm0 4h7v2H7v-2z"/></svg>
+          </span>
+          <span class="stack-card__name">JavaScript</span>
+        </li>
+        <li class="stack-card">
+          <span class="stack-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/></svg>
+          </span>
+          <span class="stack-card__name">React</span>
+        </li>
+        <li class="stack-card">
+          <span class="stack-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+          </span>
+          <span class="stack-card__name">Node.js</span>
+        </li>
+        <li class="stack-card">
+          <span class="stack-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 6h16v2H4V6zm0 5h16v2H4v-2zm0 5h16v2H4v-2z"/></svg>
+          </span>
+          <span class="stack-card__name">Git</span>
+        </li>
+        <li class="stack-card">
+          <span class="stack-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.35 10.04C18.67 6.59 15.64 4 12 4 9.11 4 6.6 5.64 5.35 8.04 2.34 8.36 0 10.91 0 14c0 3.31 2.69 6 6 6h13c2.76 0 5-2.24 5-5 0-2.64-2.05-4.78-4.65-4.96z"/></svg>
+          </span>
+          <span class="stack-card__name">雲端部署</span>
+        </li>
+      </ul>
+    </section>
+
+    <section id="contact" class="contact section-animate">
+      <div class="section-head">
+        <h2>聯絡方式</h2>
+        <p>歡迎透過以下管道與我交流</p>
+      </div>
+      <div class="contact__card">
+        <ul class="contact__list">
+          <li>
+            <span class="contact__label">Email</span>
+            <a href="mailto:hello@example.com">hello@example.com</a>
+          </li>
+          <li>
+            <span class="contact__label">GitHub</span>
+            <a href="https://github.com/CarlosLu" target="_blank" rel="noopener noreferrer">github.com/CarlosLu</a>
+          </li>
+          <li>
+            <span class="contact__label">LinkedIn</span>
+            <a href="https://linkedin.com/in/CarlosLu" target="_blank" rel="noopener noreferrer">linkedin.com/in/CarlosLu</a>
+          </li>
+        </ul>
+        <a class="btn btn--gradient btn--block" href="mailto:hello@example.com">寄信給我</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> CarlosLu. 以熱情與程式碼打造。</p>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
